@@ -1,13 +1,20 @@
-﻿Console.Write("Введите год: ");
-int year = Convert.ToInt32(Console.ReadLine());
+﻿Console.Write("Введите свою фамилию: ");
+string surname = Console.ReadLine()!.Trim();
 
-if ((year % 4 == 0 && year % 100 != 0) || year % 400 == 0)
+if (string.IsNullOrEmpty(surname))
 {
-    Console.WriteLine("Год високосный");
+    Console.WriteLine("Фамилия не введена. Завершение работы.");
+    return;
 }
-else
-{
-    Console.WriteLine("Год не високосный");
-}
+
+Random rnd = new(surname.GetHashCode() + DateTime.Now.DayOfYear);
+
+var assigned = Enumerable.Range(1, 10)
+    .OrderBy(_ => rnd.Next())
+    .Take(2)
+    .OrderBy(x => x)
+    .ToList();
+
+Console.WriteLine($"Задачи: №{assigned[0]} и №{assigned[1]}");
 
 
