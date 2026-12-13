@@ -1,13 +1,13 @@
-﻿int age = 16;
-double height = 1.55;
-bool hasAdult = false;
+﻿Console.Write("Введите год: ");
+int year = Convert.ToInt32(Console.ReadLine());
 
-if (age >= 14 && (height >= 1.5 || hasAdult))
+if ((year % 4 == 0 && year % 100 != 0) || year % 400 == 0)
 {
-    Console.WriteLine("Можно кататься");
+    Console.WriteLine("Год високосный");
 }
 else
 {
-    Console.WriteLine("Пока нельзя");
+    Console.WriteLine("Год не високосный");
 }
+
 
