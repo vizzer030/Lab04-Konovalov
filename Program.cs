@@ -1,11 +1,13 @@
-﻿int age = 15;
+﻿int age = 16;
+double height = 1.55;
+bool hasAdult = false;
 
-if (age >= 18)
+if (age >= 14 && (height >= 1.5 || hasAdult))
 {
-    Console.WriteLine("Доступ разрешён");
+    Console.WriteLine("Можно кататься");
 }
 else
 {
-    Console.WriteLine("Доступ запрещён");
-    Console.WriteLine($"До совершеннолетия осталось {18 - age} лет");
+    Console.WriteLine("Пока нельзя");
 }
+
