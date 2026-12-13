@@ -1,0 +1,15 @@
+C:\Users\Памагатор\Documents\Lab04-Konovalov\bin\Debug\net10.0\Lab04-Konovalov.exe
+C:\Users\Памагатор\Documents\Lab04-Konovalov\bin\Debug\net10.0\Lab04-Konovalov.deps.json
+C:\Users\Памагатор\Documents\Lab04-Konovalov\bin\Debug\net10.0\Lab04-Konovalov.runtimeconfig.json
+C:\Users\Памагатор\Documents\Lab04-Konovalov\bin\Debug\net10.0\Lab04-Konovalov.dll
+C:\Users\Памагатор\Documents\Lab04-Konovalov\bin\Debug\net10.0\Lab04-Konovalov.pdb
+C:\Users\Памагатор\Documents\Lab04-Konovalov\obj\Debug\net10.0\Lab04-Konovalov.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Памагатор\Documents\Lab04-Konovalov\obj\Debug\net10.0\Lab04-Konovalov.AssemblyInfoInputs.cache
+C:\Users\Памагатор\Documents\Lab04-Konovalov\obj\Debug\net10.0\Lab04-Konovalov.AssemblyInfo.cs
+C:\Users\Памагатор\Documents\Lab04-Konovalov\obj\Debug\net10.0\Lab04-Konovalov.csproj.CoreCompileInputs.cache
+C:\Users\Памагатор\Documents\Lab04-Konovalov\obj\Debug\net10.0\Lab04-Konovalov.sourcelink.json
+C:\Users\Памагатор\Documents\Lab04-Konovalov\obj\Debug\net10.0\Lab04-Konovalov.dll
+C:\Users\Памагатор\Documents\Lab04-Konovalov\obj\Debug\net10.0\refint\Lab04-Konovalov.dll
+C:\Users\Памагатор\Documents\Lab04-Konovalov\obj\Debug\net10.0\Lab04-Konovalov.pdb
+C:\Users\Памагатор\Documents\Lab04-Konovalov\obj\Debug\net10.0\Lab04-Konovalov.genruntimeconfig.cache
+C:\Users\Памагатор\Documents\Lab04-Konovalov\obj\Debug\net10.0\ref\Lab04-Konovalov.dll
